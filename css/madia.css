@@ -1,0 +1,116 @@
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .container {
+    width: 100%;
+    /* margin: auto; */
+    padding: 15px 15px;
+    
+    
+  }
+
+  .dashboard{
+    background-color: rgb(249, 250, 251);
+    display: grid;
+    grid-template-rows: 3 1fr      ;
+    grid-template-columns:repeat(12,1fr);
+
+      grid-template-areas: 
+      "header header header header header header header header header header sidbar sidbar "
+      "mony mony mony mony mony mony mony mony mony mony sidbar sidbar "
+      "custom-table custom-table custom-table custom-table custom-table custom-table . activty activty activty sidbar sidbar "
+
+
+    ;
+      
+  }
+  #header{ grid-area: header;
+
+  }
+  #sidbar{
+    grid-area: sidbar;
+  }
+  #mony{grid-area: mony;
+
+  }
+  #custom-table{
+    grid-area: custom-table;
+  }
+  #activty{
+    grid-area: activty;
+  }
+
+  @media (max-width: 600px) {
+  .dashboard {
+    background-color: rgb(249, 250, 251);
+    display: grid;
+    /* هنخلي الـ columns عمود واحد بس */
+    grid-template-columns: 1fr;
+    
+    /* الصفوف هتتحدد تلقائياً على حسب المحتوى */
+    grid-template-rows: auto; 
+    
+    /* هنا السحر: كل عنصر بياخد صف كامل لوحده بالترتيب */
+    grid-template-areas: 
+      "header"
+      "mony"
+      "custom-table"
+      "activty"
+    ;
+    
+    /* مسافات بين العناصر عشان ميبقوش لازقين في بعض */
+    gap: 15px; 
+  }
+
+  #sidbar {
+    display: none; /* هيفضل مخفي زي ما أنت عامل */
+  }
+}
+
+ @media (max-width: 500px){
+  html{
+    font-size: 8px;
+  }
+  img{
+    transform: scale(1.8);
+
+  }
+  
+
+ } 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
